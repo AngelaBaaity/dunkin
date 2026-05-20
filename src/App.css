@@ -1,4 +1,44 @@
-.App {
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f8f8f8;
+}
+
+/* Navbar Glow */
+.navbar-glow {
+  box-shadow:
+    0 10px 5px rgba(255, 122, 0, 0.4),
+    0 10px 5px rgba(255, 45, 150, 0.3),
+    0 10px 5px rgba(255, 122, 0, 0.2);
+}
+
+/* Button Glow */
+.btn-glow {
+  box-shadow:
+    0 0 20px rgba(255, 122, 0, 0.5),
+    0 0 40px rgba(255, 45, 150, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+.btn-glow:hover {
+  box-shadow:
+    0 0 30px rgba(255, 122, 0, 0.6),
+    0 0 50px rgba(255, 45, 150, 0.5);
+}
+
+/* Spin animation */
+@keyframes spinCup {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +75,4 @@
   to {
     transform: rotate(360deg);
   }
-}
+} */
