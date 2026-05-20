@@ -67,7 +67,7 @@ export default function App() {
     <div className="bg-[#f8f8f8] text-black overflow-hidden min-h-screen">
       {/* NAVBAR */}
       <nav className="w-full flex justify-center pt-6 px-6">
-        <div className="bg-white/80 backdrop-blur-xl shadow-xl rounded-full px-8 py-4 flex items-center justify-between w-full max-w-5xl navbar-glow">
+        <div className="bg-white/80 backdrop-blur-xl shadow-xl rounded-full px-8 py-4 flex items-center justify-between w-full navbar-glow">
           <h1 className="text-3xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#ff7a00] via-[#ff7a00] to-[#ff2d96] drop-shadow-[0_12px_30px_rgba(255,45,150,0.28)]">
             <span className="text-[#ff7a00] ">
               DUNK
@@ -77,7 +77,13 @@ export default function App() {
             </span>
           </h1>
 
-          <div className="hidden md:flex gap-8 font-medium text-black font-bold">
+          <div className="hidden md:flex gap-8 font-medium
+  bg-gradient-to-r
+  from-[#890045]
+  via-[#ff2d96]
+  to-[#ff79bc]
+  bg-clip-text
+  text-transparent">
             <a
               href="#"
               className="transition duration-300 hover:text-gray-900 hover:drop-shadow-[0_0_14px_rgba(255,45,150,0.35)]"
@@ -297,7 +303,7 @@ export default function App() {
       {/* FOOTER */}
       <footer className="border-t border-gray-200 py-8 px-6">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-5 items-center justify-between">
-          <h2 className="font-semibold text-gray-700">Dunkin Typography</h2>
+          <h2 className="font-semibold text-gray-700">Dunkin' </h2>
 
           <div className="flex gap-5 text-xl">
             <a
