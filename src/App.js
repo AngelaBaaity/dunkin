@@ -9,6 +9,9 @@ import doughnut from "./images/doughnut.png";
 import doughnut1 from "./images/doughnut1.png";
 import hotcoffee from "./images/hotcoffee.png";
 import latte from "./images/latte.png";
+
+import laptop from "../src/images/laptop.png";
+import iphone from "./images/iphone.png";
 import {
   FaFacebookF,
   FaTwitter,
@@ -118,78 +121,70 @@ export default function App() {
         </div>
       </nav>
 
-  {/* HERO */}
-<section className="relative max-w-7xl mx-auto px-6 pt-24 pb-16 overflow-hidden">
-  <div className="relative w-full flex flex-col items-center justify-center">
-    
-    {/* 1. HUGE BACKGROUND TEXT LAYER */}
-    {/* This container spreads across the full width. On desktop, flex-row + justify-between separates the phrase to frame the cup */}
-    <div className="w-full font-black uppercase tracking-tighter leading-[0.85] text-black select-none pointer-events-none z-10 flex flex-col md:flex-row justify-between items-center text-[3rem] sm:text-[5.5rem] md:text-[6.5rem] lg:text-[8rem]">
-      
-      {/* Left Text Block */}
-      <div className="text-center md:text-left flex flex-col">
-        <span>Daily</span>
-        <span>Ritual.</span>
-      </div>
-      
-      {/* Right Text Block (Fixed the spelling of "Elevated") */}
-      <div className="text-center md:text-right flex text-gray-200 flex-col mt-2 md:mt-0">
-        <span>Your Coffee,</span>
-        <span>Elevated.</span>
-      </div>
-    </div>
+      {/* HERO */}
+      <section className="relative max-w-7xl mx-auto px-6 pt-24 pb-16 overflow-hidden">
+        <div className="relative w-full flex flex-col items-center justify-center">
+          {/* 1. HUGE BACKGROUND TEXT LAYER */}
+          {/* This container spreads across the full width. On desktop, flex-row + justify-between separates the phrase to frame the cup */}
+          <div className="w-full font-black uppercase tracking-tighter leading-[0.85] text-black select-none pointer-events-none z-10 flex flex-col md:flex-row justify-between items-center text-[3rem] sm:text-[5.5rem] md:text-[6.5rem] lg:text-[8rem]">
+            {/* Left Text Block */}
+            <div className="text-center md:text-left flex flex-col">
+              <span>Daily</span>
+              <span>Ritual.</span>
+            </div>
 
-    {/* 2. SPINNING CUP (Perfectly centered on top of the text gap) */}
-    <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-20">
-      <motion.img
-        src={mainc}
-        alt="coffee"
-        animate={{
-          y: [0, -12, 0],
-          rotate: [0, 4, -4, 0],
-        }}
-        transition={{
-          duration: 6,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
-        // Boosted the scale slightly to mimic the prominent display cup from your mockup
-        className="w-48 h-[360px] md:w-64 md:h-[460px] object-contain drop-shadow-[0_25px_25px_rgba(0,0,0,0.15)]"
-      />
-    </div>
+            {/* Right Text Block (Fixed the spelling of "Elevated") */}
+            <div className="text-center md:text-right flex text-gray-200 flex-col mt-2 md:mt-0">
+              <span>Your Coffee,</span>
+              <span>Elevated.</span>
+            </div>
+          </div>
 
-  </div>
+          {/* 2. SPINNING CUP (Perfectly centered on top of the text gap) */}
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-20">
+            <motion.img
+              src={mainc}
+              alt="coffee"
+              animate={{
+                y: [0, -12, 0],
+                rotate: [0, 4, -4, 0],
+              }}
+              transition={{
+                duration: 6,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+              // Boosted the scale slightly to mimic the prominent display cup from your mockup
+              className="w-48 h-[360px] md:w-64 md:h-[460px] object-contain drop-shadow-[0_25px_25px_rgba(0,0,0,0.15)]"
+            />
+          </div>
+        </div>
 
-  {/* 3. CONTENT AREA (Typewriter, Subtext, Button stacked below) */}
-  <div className="relative z-30 max-w-xl mx-auto text-center px-6 mt-12 flex flex-col items-center">
-    
-   
-  </div>
-  
-    <div className="text-2xl md:text-3xl font-bold text-gray-800">
-      <Typewriter
-        words={[
-          "Fuel Your Coffee.",
-          "Start Your Day.",
-          "Coffee Elevated.",
-        ]}
-        loop={true}
-        cursor
-        cursorStyle="|"
-        typeSpeed={70}
-        deleteSpeed={40}
-        delaySpeed={2000}
-      />
-    </div>
-   {/* <button className="mt-8 text-[#ff7a00] bg-white shadow-xl px-8 py-4 rounded-full font-semibold hover:scale-105 transition duration-300 btn-glow">
+        {/* 3. CONTENT AREA (Typewriter, Subtext, Button stacked below) */}
+        <div className="relative z-30 max-w-xl mx-auto text-center px-6 mt-12 flex flex-col items-center"></div>
+
+        <div className="text-2xl md:text-3xl font-bold text-gray-800">
+          <Typewriter
+            words={["Fuel Your Coffee.", "Start Your Day.", "Coffee Elevated."]}
+            loop={true}
+            cursor
+            cursorStyle="|"
+            typeSpeed={70}
+            deleteSpeed={40}
+            delaySpeed={2000}
+          />
+        </div>
+        {/* <button className="mt-8 text-[#ff7a00] bg-white shadow-xl px-8 py-4 rounded-full font-semibold hover:scale-105 transition duration-300 btn-glow">
       Order Now
     </button> */}
-</section>
+      </section>
 
       {/* FAVORITES */}
       <section className="max-w-7xl mx-auto px-6 py-12">
         <div className="flex items-center justify-between mb-10">
-          <h2 className="text-4xl font-bold text-[#ff2d96]">Dunkin' Favorites</h2>
+          <h2 className="text-4xl font-bold text-[#ff2d96]">
+            Dunkin' Favorites
+          </h2>
 
           <button className="text-[#ff2d96] font-semibold">View All →</button>
         </div>
@@ -251,18 +246,18 @@ export default function App() {
                 initial={{ y: 50, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.8 }}
-                src="/placeholder-phone-1.png"
-                alt="phone"
-                className="w-48 rotate-[-12deg]"
+                src={laptop}
+                alt="laptop"
+                className="w-72 h-80 rotate-[-12deg]"
               />
 
               <motion.img
                 initial={{ y: 50, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 transition={{ duration: 1 }}
-                src="/placeholder-phone-2.png"
+                src={iphone}
                 alt="phone"
-                className="w-48 rotate-[10deg]"
+                className="w-44 h-56 rotate-[10deg]"
               />
             </div>
 
