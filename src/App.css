@@ -12,10 +12,9 @@ body {
   background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(20px);
 
-  box-shadow:
-    0 10px 30px rgba(255, 122, 0, 0.20);
+  box-shadow: 0 10px 30px rgba(255, 122, 0, 0.2);
 
-  border: 1px solid rgba(255,255,255,0.4);
+  border: 1px solid rgba(255, 255, 255, 0.4);
 }
 
 /* Button Glow */
@@ -41,6 +40,54 @@ body {
     transform: rotate(360deg);
   }
 }
+
+/* Store badges (Apple / Google Play) */
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  color: #111;
+  border-radius: 14px;
+  padding: 10px 14px;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.store-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.16);
+}
+
+.store-badge__icon {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.store-badge__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.store-badge__top {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  opacity: 0.75;
+}
+
+.store-badge__bottom {
+  font-size: 14px;
+  font-weight: 800;
+}
+
 /* .App {
   text-align: center;
 }
